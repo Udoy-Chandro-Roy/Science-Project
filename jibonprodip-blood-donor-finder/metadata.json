@@ -1,0 +1,6 @@
+{
+  "name": "JibonProdip Blood Donor Finder",
+  "description": "A hyper-local blood donor finder web application for Bangladesh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
